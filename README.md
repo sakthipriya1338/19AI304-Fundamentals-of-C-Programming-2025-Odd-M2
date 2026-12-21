@@ -15,7 +15,7 @@
   
   The program should display the average marks up to two decimal places and the corresponding grade. 
   
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To build a C program that receives inputs for a student’s marks in three subjects, calculates the average, and determines the grade using nested if-else statements with safe floating-point comparisons.
 # Algorithm:
@@ -56,7 +56,13 @@
 ### Step 11:
   Stop
 # Program:
+<img width="700" height="600" alt="Screenshot 2026-12-19 201336" src="https://github.com/user-attachments/assets/73fab217-826b-4550-ab9f-2e73ef298220" />
+<img width="614" height="632" alt="Screenshot 2026-12-19 201355" src="https://github.com/user-attachments/assets/f3af1177-e1e6-4f5e-ad78-12ce5e1e5d2b" />
+
+
 # Output:
+<img width="320" height="169" alt="Screenshot 2026-12-19 201411" src="https://github.com/user-attachments/assets/544de64a-de28-47d9-8c55-47b43bbde757" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -64,7 +70,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:7
   Develop a C program to display the multiplication table of a given number (15) up to 10.
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To develop a C program that prints the multiplication table of the number 15 up to 10 using a for loop.
 # Algorithm:
@@ -88,7 +94,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+<img width="685" height="454" alt="Screenshot 2026-12-19 201722" src="https://github.com/user-attachments/assets/c64048a6-1e97-436e-aaa3-89dce213df31" />
+
 # Output:
+<img width="211" height="317" alt="Screenshot 2026-12-19 201732" src="https://github.com/user-attachments/assets/2af39f7a-3fd6-465a-b8de-4da8915d84f8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -96,7 +106,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-2- Module 2 - FoC
 # Ex.No:8
   Develop a C program to check whether a given number is prime or not.
-# Date : 
+# Date : 24/10/2026
 # Aim:
  To develop a C program that determines whether an input number is a prime number using a while loop.
 # Algorithm:
@@ -131,7 +141,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+<img width="562" height="615" alt="Screenshot 2026-12-19 201949" src="https://github.com/user-attachments/assets/ce0bf332-2c2a-48a6-9225-e83b116d375b" />
+<img width="576" height="247" alt="Screenshot 2026-12-19 202007" src="https://github.com/user-attachments/assets/86ac4da0-1140-4c65-966c-b3d80a802951" />
+
+
 # Output:
+<img width="293" height="77" alt="Screenshot 2026-12-19 202019" src="https://github.com/user-attachments/assets/5248160a-8e44-43d5-820b-9c210e031198" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -139,47 +155,60 @@ Thus, the program was implemented and executed successfully, and the required ou
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
 # Ex.No:9
-  Generate the C code to display the pattern below.  
- ``` 
- 12345  
- 2   4  
- 3   3  
- 4   2  
- 54321
- ```
-# Date : 
+Generate the C code to display the pattern below.  
+
+12345  
+2   4  
+3   3  
+4   2  
+54321
+# Date : 24/10/2026
 # Aim:
- To build a C program that prints the required numeric pattern for a given value of n using nested loops.
+To build a C program that prints the required numeric pattern for a given value of n using nested loops.
+
 # Algorithm:
 ### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Declare variables i, j, n, and k.
-### Step 4: 
-  Read the value of n from the user.
-### Step 5: 
-  Set i = 1.
-### Step 6:  
-  Repeat the following steps until i > n:
-  
-  Step 6.1: For j from i to n, print j if i == 1 or j == i, otherwise print a space.
-  
-  Step 6.2: Set k = j - 2.
-  
-  Step 6.3: For j from 1 to i - 1, print k if i == n or j == i - 1, otherwise print a space.
-  
-  Step 6.4: Decrease k after each print.
-  
-  Step 6.5: Move to the next line.
-  
-### Step 7: 
-  Increase i and repeat Step 6.
-### Step 8:   
-  Stop
+Start
+
+### Step 2:
+Include the standard input-output library: #include<stdio.h>.
+
+### Step 3:
+Declare variables i, j, n, and k.
+
+### Step 4:
+Read the value of n from the user.
+
+### Step 5:
+Set i = 1.
+
+### Step 6:
+Repeat the following steps until i > n:
+
+Step 6.1: For j from i to n, print j if i == 1 or j == i, otherwise print a space.
+
+Step 6.2: Set k = j - 2.
+
+Step 6.3: For j from 1 to i - 1, print k if i == n or j == i - 1, otherwise print a space.
+
+Step 6.4: Decrease k after each print.
+
+Step 6.5: Move to the next line.
+
+Step 7:
+Increase i and repeat Step 6.
+
+Step 8:
+Stop
+
 # Program:
+<img width="718" height="602" alt="Screenshot 2026-12-19 203656" src="https://github.com/user-attachments/assets/ef63bcb6-5293-4f76-a049-29638a6881af" />
+<img width="472" height="225" alt="Screenshot 2026-12-19 203712" src="https://github.com/user-attachments/assets/e689ebb3-fb20-447c-b146-17a5ce13daa1" />
+
+
 # Output:
+<img width="315" height="223" alt="Screenshot 2026-12-19 203727" src="https://github.com/user-attachments/assets/c16502bf-fac4-4439-8c93-13e8747ef9ff" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -204,6 +233,7 @@ Thus, the program was implemented and executed successfully, and the required ou
  2  3  4  5  6  7  0  7  6  5  4  3  2
  
  1  2  3  4  5  6  7  0  7  6  5  4  3  2  1
+ # Date: 24/10/2026
 
 # Aim: 
   To formulate a C program to print a symmetric numeric pattern in which each row contains an increasing sequence of numbers from the row value up to 7, followed by 0 in the center, and then a decreasing sequence of numbers back to the row value.
@@ -232,6 +262,13 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  # Program: 
+  <img width="541" height="592" alt="Screenshot 2026-12-19 203958" src="https://github.com/user-attachments/assets/dadaf73f-5fc8-40fc-920a-73ae275e4d97" />
+   <img width="346" height="186" alt="Screenshot 2026-12-19 204005" src="https://github.com/user-attachments/assets/1d737174-f9ba-492a-8e23-055851a80470" />
+
+  
+ # Output:
+  <img width="392" height="329" alt="Screenshot 2026-12-19 204012" src="https://github.com/user-attachments/assets/34bfbec0-8317-469d-9f0a-a92bf10ac3e6" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
-
